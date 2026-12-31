@@ -15,8 +15,7 @@ jobs:
           p=Path('scripts/build.mjs')
           s=p.read_text(encoding='utf-8')
           line='طراحی سایت و سئو: <a href="https://digibenis.ir" target="_blank" rel="noopener">DigiBenis</a>'
-          old='''      <p>© ۱۴۰۵ DigiBenis Horizon — پروژه‌ی ${site.owner}. همه‌ی حقوق محفوظ است.</p>
-      <p class="made">'''
+          old='      <p>© ۱۴۰۵ DigiBenis Horizon — پروژه‌ی ${site.owner}. همه‌ی حقوق محفوظ است.</p>\n      <p class="made">'
           new=old.replace('      <p class="made">', '      <p>'+line+'</p>\n      <p class="made">')
           assert s.count(old)==1, s.count(old)
           p.write_text(s.replace(old,new),encoding='utf-8')
