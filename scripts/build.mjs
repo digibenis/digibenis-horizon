@@ -190,6 +190,7 @@ function footer(p) {
     </div>
     <div class="footer-bottom">
       <p>© ۱۴۰۵ DigiBenis Horizon — پروژه‌ی ${site.owner}. همه‌ی حقوق محفوظ است.</p>
+      <p>طراحی سایت و سئو: <a href="https://digibenis.ir" target="_blank" rel="noopener">DigiBenis</a></p>
       <p class="made">${icon('sun')} ساخته‌شده با نگاه به افق</p>
     </div>
   </div>
